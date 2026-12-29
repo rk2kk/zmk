@@ -6,10 +6,12 @@ manifest:
       url-base: https://github.com/zmkfirmware
     - name: cormoran
       url-base: https://github.com/cormoran
+    - name: rk2kk
+      url-base: https://github.com/rk2kk
   projects:
     - name: zephyr
-      url: https://github.com/sekigon-gonnoc/zephyr
-      revision: 4ee88178a632be8cf77b2a018fc2fbf49a3c27ac
+      remote: rk2kk
+      revision: v4.1.0+zmk-fixes+nrf-half-duplex-uart+nemu-link
       clone-depth: 1
       import:
         name-blocklist:
